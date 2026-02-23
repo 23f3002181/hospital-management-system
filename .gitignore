@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+*.sqlite
+*.db
+
+# Flask
+instance/
+.env
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Vue
+frontend/dist/
+frontend/.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Reports and exports
+reports/*.html
+reports/*.pdf
+exports/csv/*.csv
+
+# Logs
+logs/*.log
